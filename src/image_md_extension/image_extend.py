@@ -20,7 +20,7 @@ text = '''
 config = {
     "image_md_extension.image_extend": {
        "source": ".",
-       "target": "."
+       "target": "/tmp"
     }
 }
 
