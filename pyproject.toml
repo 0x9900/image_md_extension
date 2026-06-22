@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "image_md_extension"
+version = "0.1.0"
+dependencies = [
+    "markdown>=3.0",
+    "lxml",
+    "pillow",
+]
+
+[project.entry-points."markdown.extensions"]
+image_extend = "image_md_extension.image_extend:ImageExtension"
