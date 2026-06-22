@@ -1,2 +1,0 @@
-[markdown.extensions]
-image_extend = image_md_extension.image_extend:ImageExtension

@@ -1,11 +1,14 @@
 # Byte-compiled / optimized / DLL files
 __pycache__/
-_version.py
 *.py[cod]
 *$py.class
 *.conf
 *.whl
 *.swp
+dxcluster.yaml
+alter_schema.sql
+upload.sh
+_version.py
 
 # C extensions
 *.so
@@ -38,7 +41,6 @@ share/python-wheels/
 .installed.cfg
 *.egg
 MANIFEST
-upload.sh
 
 # PyInstaller
 #  Usually these files are written by a python script from a template

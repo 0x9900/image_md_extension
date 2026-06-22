@@ -13,3 +13,7 @@ dependencies = [
 
 [project.entry-points."markdown.extensions"]
 image_extend = "image_md_extension.image_extend:ImageExtension"
+
+[tool.setuptools]
+packages = ["image_md_extension"]
+package-dir = {"" = "src"}
